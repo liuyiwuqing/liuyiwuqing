@@ -2,7 +2,7 @@
 
 # 柳意梧情
 
-### LY WQ · Independent Developer
+### LYWQ · Independent Developer
 
 **让想法落地，让产品持续生长。**
 
