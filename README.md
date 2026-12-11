@@ -2,53 +2,54 @@
 
 # 柳意梧情
 
-### LYWQ · Independent Developer
+**LYWQ · Independent Developer**
 
-**让想法落地，让产品持续生长。**
+让想法落地，让产品持续生长。
 
-软件开发 · 独立产品 · AI 应用 · 智能硬件
+独立开发 · 软件产品 · AI Agent · 智能硬件
 
-[木因网络](https://auth.muyin.site/) · [木因博客](https://blog.muyin.site/) · [GitHub](https://github.com/liuyiwuqing)
+[木因网络](https://auth.muyin.site/) · [技术博客](https://blog.muyin.site/) · [GitHub](https://github.com/liuyiwuqing)
 
 </div>
 
 ---
 
-## 关于我
+## About Me
 
-你好，我是柳意梧情，一名热衷于技术实践、产品创造和 AI 应用探索的开发者，也是「木因网络」的建设者。
+你好，我是柳意梧情，独立开发者，也是 **木因网络（Muyin Network）** 的建设者。
 
-我喜欢把想法变成真正可用的产品，从需求分析、技术选型、系统架构，到前后端开发、部署运维和持续迭代，尽可能参与产品的完整生命周期。
+我热衷于技术实践与产品创造，喜欢从一个想法出发，将它逐步变成真正可用的软件产品。
 
-目前主要关注：
+从需求分析、架构设计，到前后端开发、部署运维和持续迭代，我关注的不只是功能能否实现，更在意产品是否实用、稳定，以及能否长期发展。
 
-- **后端开发：** Java、Spring Boot、业务系统与服务端架构。
-- **前端开发：** Vue、TypeScript、现代 Web 应用。
-- **独立产品：** Halo 插件、主题及个人软件产品。
-- **AI 技术：** AI Agent、MCP、智能自动化与知识管理。
-- **智能硬件：** ESP32、嵌入式开发与 AI 桌面宠物。
+**我的关注方向：**
 
-> 不止于实现功能，更希望把软件做成长期可用、持续进化的产品。
+- **Software Engineering** — Java、Spring Boot、Vue、TypeScript 与全栈应用开发。
+- **Independent Products** — 独立软件产品、Halo 插件与主题生态。
+- **AI & Agents** — AI Agent、MCP、智能自动化与长期记忆。
+- **Embedded & IoT** — ESP32、嵌入式开发与 AI 智能硬件。
 
-## 我的产品
+> 技术是实现想法的工具，创造真正有价值的产品才是目的。
 
-### 木因网络 · Muyin Network
+## Muyin Network
 
-围绕软件产品、Halo 生态和独立开发持续构建产品与服务。
+### 木因网络 · 让产品持续生长
 
-| 产品 | 介绍 | 入口 |
+木因网络是我持续建设的个人产品与技术品牌，围绕软件产品、开发者工具和 Halo 生态展开。
+
+| 平台 | 内容 | 地址 |
 |:--|:--|:--|
-| 木因授权中心 | 产品目录、用户授权与软件产品管理 | [访问授权中心](https://auth.muyin.site/) |
-| 木因博客 | 技术文章、开发记录、产品介绍与项目展示 | [访问博客](https://blog.muyin.site/) |
-| Halo 插件与主题 | 面向 Halo 博客系统的功能扩展与主题开发 | [查看项目集](https://blog.muyin.site/portfolio) |
+| 木因授权中心 | 软件产品、产品目录与授权服务 | [auth.muyin.site](https://auth.muyin.site/) |
+| 木因博客 | 技术文章、开发记录与产品动态 | [blog.muyin.site](https://blog.muyin.site/) |
+| 项目集 | Halo 插件、主题及其他项目 | [浏览项目](https://blog.muyin.site/portfolio) |
 
-## 开源项目
+## Selected Projects
 
-### Halo 生态
+### Halo Ecosystem
 
-持续开发 Halo 主题和插件，让站点拥有更丰富的功能与更好的使用体验。
+围绕 Halo 博客系统开发插件与主题，持续完善站点功能和使用体验。
 
-| 项目 | 项目地址 |
+| 项目 | 仓库 |
 |:--|:--|
 | Hydro-Minim | [halo-theme-hydro-minim](https://github.com/liuyiwuqing/halo-theme-hydro-minim) |
 | Halo SSO | [halo-plugin-sso](https://github.com/liuyiwuqing/halo-plugin-sso) |
@@ -61,69 +62,69 @@
 
 更多项目：[木因博客 · 项目集](https://blog.muyin.site/portfolio)
 
-### AI 与智能硬件
+### AI & Intelligent Hardware
 
-| 项目 | 项目介绍 | 技术方向 |
-|:--|:--|:--|
-| Qitomo · AI Desktop Pet | 基于 ESP32-S3 的 AI 桌面宠物，探索语音交互、消息触达与成长陪伴 | ESP32、C/C++、AI |
-| NEXUS CORE | 面向智能设备的后端服务，探索设备管理、消息处理与 AI 能力集成 | Java 21、Spring Boot、MQTT |
+探索 AI 与软硬件结合的更多可能性。
 
-### 独立开发与工具
+| 项目 | 方向 |
+|:--|:--|
+| **Qitomo · AI Desktop Pet** | 基于 ESP32-S3 的 AI 桌面宠物，探索语音交互、消息触达与成长陪伴。 |
+| **NEXUS CORE** | 面向智能设备的后端服务，探索设备管理、消息处理与 AI 能力集成。 |
 
-- [LinkPlanet](https://github.com/liuyiwuqing/LinkPlanet) — 网站导航与独立网站目录平台。
-- [Timetable](https://github.com/liuyiwuqing/timetable) — 面向教师场景的课程表管理工具。
+### Independent Development
 
-[浏览全部公开仓库 →](https://github.com/liuyiwuqing?tab=repositories)
+- **[LinkPlanet](https://github.com/liuyiwuqing/LinkPlanet)** — 网站导航与独立网站目录平台。
+- **[Timetable](https://github.com/liuyiwuqing/timetable)** — 面向教师场景的课程表管理工具。
 
-## 技术栈
+[查看全部公开仓库 →](https://github.com/liuyiwuqing?tab=repositories)
 
-**编程语言**
+## Tech Stack
+
+**Languages**
 
 `Java` `JavaScript` `TypeScript` `SQL` `C/C++` `Go` `Shell`
 
-**后端技术**
+**Backend & Frameworks**
 
 `Spring Boot` `Node.js` `MyBatis-Plus` `REST API`
 
-**前端技术**
+**Frontend**
 
 `Vue 3` `Vite` `HTML5` `CSS3`
 
-**数据库与中间件**
+**Database & Middleware**
 
 `MySQL` `PostgreSQL` `Redis` `OceanBase` `Doris` `MQTT`
 
-**开发与运维**
+**Infrastructure & Tools**
 
-`Docker` `Linux` `Git` `Nginx` `CI/CD`
+`Docker` `Linux` `Nginx` `Git` `CI/CD`
 
-**AI 与新技术**
+**AI & IoT**
 
 `AI Agent` `MCP` `OpenViking` `ESP32`
 
-## 正在探索
+## What I'm Exploring
 
-- **AI Agent：** 探索更可靠的智能体工作流、工具调用和长期记忆。
-- **独立产品：** 持续完善木因网络产品体系，让项目真正服务用户。
-- **开发者工具：** 通过自动化与工程化提升开发效率。
-- **智能硬件：** 将 AI、传感器与嵌入式设备结合，创造更有趣的交互体验。
+- **AI Agent** — 更可靠的智能体工作流、工具调用和长期记忆机制。
+- **Product Building** — 持续完善木因网络产品体系，让想法真正服务用户。
+- **Developer Experience** — 通过工程化、自动化和智能工具提升开发效率。
+- **AIoT** — 将 AI、传感器与嵌入式设备结合，探索更自然的人机交互。
 
-## 技术与产品动态
+## Connect
 
-这里记录技术实践、产品设计、开发经验与项目进展。
+技术实践、产品设计、开发经验与项目进展，都会持续记录在这里：
 
-- [木因博客](https://blog.muyin.site/)
-- [项目集](https://blog.muyin.site/portfolio)
-- [木因授权中心](https://auth.muyin.site/)
+- **Blog：** [blog.muyin.site](https://blog.muyin.site/)
+- **Products：** [auth.muyin.site](https://auth.muyin.site/)
+- **Projects：** [GitHub Repositories](https://github.com/liuyiwuqing?tab=repositories)
 
 ---
 
 <div align="center">
 
-### Build with purpose. Create with passion.
+**Build with purpose. Create with passion.**
 
-**柳意梧情 · 木因网络**
-
-[GitHub](https://github.com/liuyiwuqing) · [产品中心](https://auth.muyin.site/) · [技术博客](https://blog.muyin.site/)
+柳意梧情 · 木因网络
 
 </div>
